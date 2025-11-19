@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\DanielMeseguerSilva\\source\\repos\\projectGit\\",
+  "WorkspaceRootPath": "C:\\Users\\DanielMeseguerSilva\\Documents\\Programacion\\pruebas-programacion01\\projectGit\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8FC7810C-834C-4E84-BFEA-C080A33CEFD5}|projectGit\\projectGit.vcxproj|C:\\Users\\DanielMeseguerSilva\\source\\repos\\projectGit\\projectGit\\FileName.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{8FC7810C-834C-4E84-BFEA-C080A33CEFD5}|projectGit\\projectGit.vcxproj|C:\\Users\\DanielMeseguerSilva\\Documents\\Programacion\\pruebas-programacion01\\projectGit\\projectGit\\FileName.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{8FC7810C-834C-4E84-BFEA-C080A33CEFD5}|projectGit\\projectGit.vcxproj|solutionrelative:projectGit\\FileName.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
@@ -24,23 +24,22 @@
               "DocumentIndex": 1,
               "Title": "Hundir.cpp",
               "DocumentMoniker": "C:\\Users\\DanielMeseguerSilva\\source\\repos\\Hundir la flota\\Hundir la flota\\Hundir.cpp",
-              "RelativeDocumentMoniker": "..\\Hundir la flota\\Hundir la flota\\Hundir.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\Hundir la flota\\Hundir la flota\\Hundir.cpp",
               "ToolTip": "C:\\Users\\DanielMeseguerSilva\\source\\repos\\Hundir la flota\\Hundir la flota\\Hundir.cpp",
-              "RelativeToolTip": "..\\Hundir la flota\\Hundir la flota\\Hundir.cpp",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Hundir la flota\\Hundir la flota\\Hundir.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-11-19T11:49:08.815Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T11:49:08.815Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "FileName.cpp",
-              "DocumentMoniker": "C:\\Users\\DanielMeseguerSilva\\source\\repos\\projectGit\\projectGit\\FileName.cpp",
+              "DocumentMoniker": "C:\\Users\\DanielMeseguerSilva\\Documents\\Programacion\\pruebas-programacion01\\projectGit\\projectGit\\FileName.cpp",
               "RelativeDocumentMoniker": "projectGit\\FileName.cpp",
-              "ToolTip": "C:\\Users\\DanielMeseguerSilva\\source\\repos\\projectGit\\projectGit\\FileName.cpp",
+              "ToolTip": "C:\\Users\\DanielMeseguerSilva\\Documents\\Programacion\\pruebas-programacion01\\projectGit\\projectGit\\FileName.cpp",
               "RelativeToolTip": "projectGit\\FileName.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-11-19T11:48:27.068Z",
               "EditorCaption": ""
