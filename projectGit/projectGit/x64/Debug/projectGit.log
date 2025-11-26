@@ -1,0 +1,3 @@
+﻿  FileName.cpp
+C:\Users\DanielMeseguerSilva\Desktop\pruebas-programacion01\projectGit\projectGit\FileName.cpp(9,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  projectGit.vcxproj -> C:\Users\DanielMeseguerSilva\Desktop\pruebas-programacion01\projectGit\x64\Debug\projectGit.exe
